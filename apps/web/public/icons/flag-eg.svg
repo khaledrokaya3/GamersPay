@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 22" role="img" aria-labelledby="title">
+  <title>Egyptian flag</title>
+  <path fill="#ce1126" d="M0 0h32v7.33H0z"/>
+  <path fill="#fff" d="M0 7.33h32v7.34H0z"/>
+  <path fill="#000" d="M0 14.67h32V22H0z"/>
+  <path fill="#c09300" d="m16 8.3 1 1.8 2-.4-1.1 1.6 1.1 1.6-2-.4-1 1.8-1-1.8-2 .4 1.1-1.6-1.1-1.6 2 .4z"/>
+</svg>

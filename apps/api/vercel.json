@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "fastify",
+  "installCommand": "npm install --include=dev",
+  "buildCommand": "npx tsc -p tsconfig.json && node scripts/bundle-vercel.cjs"
+}

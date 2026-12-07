@@ -1,0 +1,44 @@
+{
+  "name": "moneytracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Repository holding the Fastify API and the React website",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepare": "husky || exit 0",
+    "test:unit": "npm --prefix apps/api run test:unit",
+    "test:order-edit": "npm --prefix apps/api run test:order-edit",
+    "test:commerce-display": "npm --prefix apps/api run test:commerce-display",
+    "test:order-edit:localdb": "npm --prefix apps/api run test:order-edit:localdb",
+    "test:wallet-daily:localdb": "npm --prefix apps/api run test:wallet-daily:localdb",
+    "test:audit-repairs:localdb": "npm --prefix apps/api run test:audit-repairs:localdb",
+    "test:audit-schema:localdb": "npm --prefix apps/api run test:audit-schema:localdb",
+    "test:audit-bot-rate:localdb": "npm --prefix apps/api run test:audit-bot-rate:localdb",
+    "test:audit-investments:localdb": "npm --prefix apps/api run test:audit-investments:localdb",
+    "test:audit-wallet-invariants:localdb": "npm --prefix apps/api run test:audit-wallet-invariants:localdb",
+    "test:audit-entry-mode:localdb": "npm --prefix apps/api run test:audit-entry-mode:localdb",
+    "test:capital-display": "npm --prefix apps/web run test:capital-display"
+  },
+  "devDependencies": {
+    "@eslint/js": "*",
+    "eslint": "*",
+    "eslint-plugin-react-hooks": "*",
+    "eslint-plugin-react-refresh": "*",
+    "globals": "*",
+    "husky": "*",
+    "lint-staged": "*",
+    "prettier": "*",
+    "typescript": "5.9.3",
+    "typescript-eslint": "*"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,mjs,cjs,json,md,css,yml}": "prettier --write",
+    "*.{ts,tsx}": "eslint --fix"
+  }
+}

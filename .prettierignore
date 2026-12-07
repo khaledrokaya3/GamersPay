@@ -1,0 +1,7 @@
+dist
+coverage
+node_modules
+package-lock.json
+apps/web/dev-dist
+apps/api/prisma/migrations
+apps/api/src/vercel-runtime.cjs

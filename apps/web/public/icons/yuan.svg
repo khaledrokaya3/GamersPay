@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="title">
+  <title>Chinese Yuan</title>
+  <circle cx="16" cy="16" r="15" fill="#dc2626" stroke="#fca5a5" stroke-width="1.5"/>
+  <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M9 8.5 16 17l7-8.5M16 17v7M11 19h10"/>
+</svg>

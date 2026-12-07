@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm install --include=dev",
+  "buildCommand": "npx tsc -p tsconfig.json --noEmit && npx vite build",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://moneytracker-api.runasp.net/api/:path*"
+    }
+  ]
+}
